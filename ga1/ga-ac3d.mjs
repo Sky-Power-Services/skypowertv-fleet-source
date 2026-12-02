@@ -1,0 +1,60 @@
+// Small AC3Db reader for the pinned GA exterior conversion. No external tools.
+// Reject unsupported input rather than silently dropping transforms or surfaces.
+import * as T from '../vendor/build/three.module.js';
+
+export function readAC3D(text) {
+  const lines = text.split(/\r?\n/);
+  let at = 0;
+  if (lines[at++] !== 'AC3Db') throw Error('Expected AC3Db');
+  const materials = [];
+  while (lines[at]?.startsWith('MATERIAL ')) {
+    const line = lines[at++];
+    const rgb = / rgb ([\d.]+) ([\d.]+) ([\d.]+)/.exec(line);
+    materials.push({ name: /"([^"]+)"/.exec(line)[1], rgb: rgb.slice(1).map(Number) });
+  }
+  function object(parent = new T.Matrix4()) {
+    while (!lines[at]?.trim()) at++;
+    if (!lines[at++].startsWith('OBJECT ')) throw Error('Expected OBJECT');
+    const node = { name: '', vertices: [], faces: [], children: [], texture: null };
+    const local = new T.Matrix4();
+    let kids;
+    while (at < lines.length) {
+      const line = lines[at++].trim();
+      const [key, ...values] = line.split(/\s+/);
+      if (key === 'name') node.name = JSON.parse(line.slice(5));
+      else if (key === 'texture') node.texture = JSON.parse(line.slice(8));
+      else if (key === 'data') {
+        let remaining = Number(values[0]);
+        while (remaining > 0) remaining -= Buffer.byteLength(lines[at++], 'utf8') + 1;
+        if (remaining < -1) throw Error('Unsupported multiline AC3D data');
+      }
+      else if (key === 'loc') local.setPosition(...values.map(Number));
+      else if (key === 'rot') {
+        const v = values.map(Number), p = new T.Vector3().setFromMatrixPosition(local);
+        local.set(v[0], v[1], v[2], 0, v[3], v[4], v[5], 0, v[6], v[7], v[8], 0, 0, 0, 0, 1);
+        local.setPosition(p);
+      } else if (key === 'numvert') {
+        for (let i = 0; i < Number(values[0]); i++) node.vertices.push(lines[at++].trim().split(/\s+/).map(Number));
+      } else if (key === 'numsurf') {
+        for (let i = 0; i < Number(values[0]); i++) {
+          const flags = parseInt(lines[at++].split(/\s+/)[1]);
+          if ((flags & 15) > 2) throw Error('Unknown surface type');
+          const material = Number(lines[at++].split(/\s+/)[1]);
+          const count = Number(lines[at++].split(/\s+/)[1]), refs = [];
+          for (let j = 0; j < count; j++) refs.push(lines[at++].trim().split(/\s+/).map(Number));
+          // Wire/loop aids have no shaded surface in the exterior glTF.
+          if ((flags & 15) === 0) node.faces.push({ material, refs });
+        }
+      } else if (key === 'kids') { kids = Number(values[0]); break; }
+      else if (!['', 'crease', 'texrep', 'texoff'].includes(key)) throw Error('Unsupported AC3D field ' + key);
+      else if (key === 'texrep' && values.some(v => Number(v) !== 1)) throw Error('Unsupported texrep');
+      else if (key === 'texoff' && values.some(v => Number(v) !== 0)) throw Error('Unsupported texoff');
+    }
+    if (kids === undefined) throw Error('Missing children count');
+    node.matrix = parent.clone().multiply(local);
+    node.vertices = node.vertices.map(v => new T.Vector3(...v).applyMatrix4(node.matrix).toArray());
+    for (let i = 0; i < kids; i++) node.children.push(object(node.matrix));
+    return node;
+  }
+  return { materials, root: object() };
+}

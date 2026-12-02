@@ -20,8 +20,26 @@ Each release of this repository attaches:
 
 ## Our changes
 
-None yet. When we change a model, for example by making simplified versions for distant aircraft, the scripts and
-changed files will go here, with a dated release.
+### 2026-12-02: Cessna 172 and Cessna 152 (release `fleet-2026-12-02`)
+
+We converted two FlightGear general-aviation models ourselves for the SkyPowerTV player:
+
+| Model | Upstream | Pinned revision | Licence |
+| --- | --- | --- | --- |
+| Cessna 172P | [c172p-team/c172p](https://github.com/c172p-team/c172p) | `66ae50bd092ab2487caea3f53fbee7640920cdb9` | GPL-2.0 |
+| Cessna 152 | [FGMEMBERS/c152](https://github.com/FGMEMBERS/c152) | `b8286b92050c4b77050ea262f6d2dedcc587b219` | GPL-2.0 |
+
+[ga1/](ga1/) holds the complete scripts we used and the exact upstream files (URL + SHA-256 per file) they read:
+
+- `ga-sources.json` and `fetch-ga-sources.mjs`: download the pinned upstream files and verify their hashes.
+- `ga-ac3d.mjs`: AC3D geometry reader. `convert-ga.mjs`: builds the two glTF levels of detail. `register-ga.mjs`:
+  writes the player's asset entries.
+- `SERVED-ga1.json`: SHA-256 of each file we serve. The release attaches them as
+  `skypowertv-served-models-2026-12-02-ga1.zip`.
+
+Both upstream licence files contain GPL version 2. No explicit "or any later version" grant was established for these
+two models, so we treat them as GPL-2.0-only and keep them in their own files, separate from GPL-3.0 material. Authors
+are credited in the upstream README/set files linked above and on SkyPowerTV's credits page.
 
 ## Not part of these models
 

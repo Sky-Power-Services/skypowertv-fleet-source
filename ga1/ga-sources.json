@@ -1,0 +1,55 @@
+{
+  "licence": "GPL-2.0-only",
+  "files": [
+    {
+      "url": "https://raw.githubusercontent.com/c172p-team/c172p/66ae50bd092ab2487caea3f53fbee7640920cdb9/LICENSE",
+      "saveAs": "LICENSE",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c172p-team/c172p/66ae50bd092ab2487caea3f53fbee7640920cdb9/README.md",
+      "saveAs": "README.md",
+      "sha256": "3f66140aaeb26fc29f8633676efae9e278f106a1dc95b384f01db8fe965c3707"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c172p-team/c172p/66ae50bd092ab2487caea3f53fbee7640920cdb9/c172p-set.xml",
+      "saveAs": "c172p-set.xml",
+      "sha256": "fcbf294120301c5aad89b388feaf32d608a73667e1425d06dff8dae8dc96db1a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c172p-team/c172p/66ae50bd092ab2487caea3f53fbee7640920cdb9/Models/c172-common.ac",
+      "saveAs": "c172-common.ac",
+      "sha256": "2026d777964edf0efd41db950392d19eccd503bf9f14288e1c6930a84072239b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/c172p-team/c172p/66ae50bd092ab2487caea3f53fbee7640920cdb9/Models/c172p.xml",
+      "saveAs": "Models_c172p.xml",
+      "sha256": "e800842f304f289b3f8f5996ffba5766cf595575f8ea7d61e04a1eede04d208a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/LICENSE",
+      "saveAs": "c152_LICENSE",
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/README.md",
+      "saveAs": "c152_README.md",
+      "sha256": "68a9ee6389998e5708f015417e7eb229cf5cd5ec7a092ac96828bb66bffa5056"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/c152-set.xml",
+      "saveAs": "c152_c152-set.xml",
+      "sha256": "7c2356d5f30d6f6bfe1d6d32c4f36eef1ffc5754ec77b903610da66702ad924b"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/Models/c152.ac",
+      "saveAs": "c152_Models_c152.ac",
+      "sha256": "fdb629cbb5367908a37363a3bc81ceedc38371e960a3ee7cc6ad836571849af2"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/Models/c152.xml",
+      "saveAs": "c152_Models_c152.xml",
+      "sha256": "c13975cec161c1705d62cddcf6c25dca6c0d281e66d8e3667bb7e9cd7ec46cff"
+    }
+  ]
+}
