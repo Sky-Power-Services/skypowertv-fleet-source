@@ -41,20 +41,43 @@ Both upstream licence files contain GPL version 2. No explicit "or any later ver
 two models, so we treat them as GPL-2.0-only and keep them in their own files, separate from GPL-3.0 material. Authors
 are credited in the upstream README/set files linked above and on SkyPowerTV's credits page.
 
+### 2026-12-22: hangar liveries, far views and repainted airframes (release `fleet-2026-12-22`)
+
+| Folder | What it covers | Licence |
+| --- | --- | --- |
+| [fg1/](fg1/) | 556 liveries we converted from FlightGear's [FGData](https://gitlab.com/flightgear/fgdata) at `6da063069809cb53f2674fa309fbf38e8aeeea54` and [FGAddon](https://svn.code.sf.net/p/flightgear/fgaddon/) revision 21990 | GPL-2.0-only |
+| [fleet1/](fleet1/) | 765 files made from the models in SERVED.json: unpainted airframes, simplified far views and repainted or relinked descriptors | GPL-2.0-or-later; the 767s GPL-3.0 |
+| [ga1/](ga1/) | Piper PA-28, Pilatus PC-12 and Embraer ERJ 145 added; scripts updated | GPL-2.0-only |
+
+- `SERVED-*.json`: SHA-256 of each file we serve, with its authors and pinned upstream files.
+- `fg1/fg-sources.json`: every upstream FGData file used, with its git blob id. `fg1/convert-fg.mjs` and
+  `fg1/livery-batch.mjs` convert them; `import-batch.mjs` and `to-shared-base.mjs` share one airframe between liveries.
+- `fleet1/lod.mjs` makes the unpainted and far-view files. `fleet-vector-render.py` and `pack-fleet-liveries.mjs` paint
+  the schemes in `fleet-liveries.json`; `fg1/livery3c-generator.py` and the two `repair-*.py` scripts correct paint.
+- The release attaches the files as `skypowertv-served-models-2026-12-22-fg1.zip` (SHA-256 `970ca9ea392bb6c4287f78ef4d9e1457a592a9ccae8ec6e476a9b21f22a27f25`)
+  and `skypowertv-served-models-2026-12-22-fleet1.zip` (SHA-256 `61a66ddba6e27f01cb0744df84450ffac9ec3be265c6a52ce0208d2d651d9914`).
+
+The scripts expect three.js r170 at `vendor/` and the npm packages named at the top of each file, and were run
+from the folder that holds `models/fleet/`. We changed the upstream files on 2026-12-01 to 2026-12-22: exterior parts
+only, converted to glTF, simplified, and textures repacked as KTX2. FGData's README says "GNU GPL" and its licence
+file is version 2; we treat those models as GPL-2.0-only. They come with no warranty.
+
 ## Not part of these models
 
 The SkyPowerTV player, its services and its data are separate works. They load these files but are not part of them.
 
 ## Written offer
 
-The upstream FlightGear files are linked from LiveSFO's `UPSTREAM-LINKS.json`, not copied. For at least three years
+The upstream FlightGear files are linked from LiveSFO's `UPSTREAM-LINKS.json` and our `fg-sources.json` and
+`ga-sources.json`, not copied. For at least three years
 after we last serve these models, we will give anyone who asks a complete machine-readable copy of their
 corresponding source, including those upstream files. We will charge no more than the cost of physically
 distributing it. To ask, open an issue on this repository.
 
 ## Licences and credits
 
-- The models and conversions: the GNU General Public License, version 2 ([COPYING](COPYING)). Some upstream
+- The models and conversions: the GNU General Public License, version 2 ([COPYING](COPYING)), and version 3
+  ([COPYING.GPL-3.0](COPYING.GPL-3.0)) for the Boeing 767s. Some upstream
   notices add "or any later version". Each package's notices are in LiveSFO's source archive.
 - Liveries traced from photos: adapted from photos under CC BY 2.0, CC BY 4.0, CC0 or the public domain. SERVED.json
   names each photo, its author and its licence, and SkyPowerTV's credits page lists them.

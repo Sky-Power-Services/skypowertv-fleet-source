@@ -50,6 +50,66 @@
       "url": "https://raw.githubusercontent.com/FGMEMBERS/c152/b8286b92050c4b77050ea262f6d2dedcc587b219/Models/c152.xml",
       "saveAs": "c152_Models_c152.xml",
       "sha256": "c13975cec161c1705d62cddcf6c25dca6c0d281e66d8e3667bb7e9cd7ec46cff"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/Piper-PA-28/a00d816bb694720cb8d19b77659c66c0aae07d56/COPYING",
+      "saveAs": "p28a_COPYING",
+      "sha256": "dcc100d4161cc0b7177545ab6e47216f84857cda3843847c792a25289852dcaa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/Piper-PA-28/a00d816bb694720cb8d19b77659c66c0aae07d56/Read-Me.txt",
+      "saveAs": "p28a_README.txt",
+      "sha256": "7c2f69e41710300df619402f192a2ee00eab443571403b25be3e371a7cf69916"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/Piper-PA-28/a00d816bb694720cb8d19b77659c66c0aae07d56/Models/pa28.ac",
+      "saveAs": "p28a.ac",
+      "sha256": "b819d6910527c71d7b7297212d4acfc7049807f89a9ca800dc4cd9bf775ca1e9"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/Piper-PA-28/a00d816bb694720cb8d19b77659c66c0aae07d56/Models/pa28.xml",
+      "saveAs": "p28a.xml",
+      "sha256": "548cade7cc8915f93ffd66ceb312530d7bfc1b289194ef1d376fc23d9a6cbc7c"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/PC-12/f53d372adc5d1d78e4f13a41586f4955588e4a02/COPYING",
+      "saveAs": "pc12_COPYING",
+      "sha256": "dcc100d4161cc0b7177545ab6e47216f84857cda3843847c792a25289852dcaa"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/PC-12/f53d372adc5d1d78e4f13a41586f4955588e4a02/README.txt",
+      "saveAs": "pc12_README.txt",
+      "sha256": "15f800cbd09d4324ca5617bd0f0d600a8919914c5979a079fe4d023f1a79b6c0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/PC-12/f53d372adc5d1d78e4f13a41586f4955588e4a02/Models/pc12.ac",
+      "saveAs": "pc12.ac",
+      "sha256": "cb394c243051bc8cfbc33933f84558e47d4a88853820addf71014694530417b7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/FGMEMBERS/PC-12/f53d372adc5d1d78e4f13a41586f4955588e4a02/Models/pc12.xml",
+      "saveAs": "pc12.xml",
+      "sha256": "2c933ec084c15e0fbe655195bf2af706dbdd983fb25e500c7bb7bd22f997b58a"
+    },
+    {
+      "url": "https://svn.code.sf.net/p/flightgear/fgaddon/branches/release-2024.1/Aircraft/Embraer-ERJ-145/COPYING?p=12678",
+      "saveAs": "e145_COPYING",
+      "sha256": "dcc100d4161cc0b7177545ab6e47216f84857cda3843847c792a25289852dcaa"
+    },
+    {
+      "url": "https://svn.code.sf.net/p/flightgear/fgaddon/branches/release-2024.1/Aircraft/Embraer-ERJ-145/Read-Me.txt?p=12678",
+      "saveAs": "e145_README.txt",
+      "sha256": "22b65fd2c1a6f5d627b77f49b6e5d287dc3d40d007794529a0ecdb37e2efa5bf"
+    },
+    {
+      "url": "https://svn.code.sf.net/p/flightgear/fgaddon/branches/release-2024.1/Aircraft/Embraer-ERJ-145/Models/erj145.ac?p=12678",
+      "saveAs": "e145.ac",
+      "sha256": "850661ad35268df5e3ef7b2ed5aec6591573d3ed3f65943b63c0897e72c3a570"
+    },
+    {
+      "url": "https://svn.code.sf.net/p/flightgear/fgaddon/branches/release-2024.1/Aircraft/Embraer-ERJ-145/Models/erj145.xml?p=12678",
+      "saveAs": "e145.xml",
+      "sha256": "69f66eda352933e413c3044a11bcb6891f8e9368fc03718a3d63e67fbaa4f1f3"
     }
   ]
 }

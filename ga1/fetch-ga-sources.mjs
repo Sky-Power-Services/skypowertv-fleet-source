@@ -10,6 +10,9 @@ import manifest from './ga-sources.json' with { type: 'json' };
 
 const project = fileURLToPath(new URL('../../', import.meta.url));
 const destination = resolve(process.argv[2] || '.ga1');
+const requested = process.argv.slice(3);
+const files = requested.length ? manifest.files.filter(entry => requested.includes(entry.saveAs)) : manifest.files;
+if (requested.some(name => !files.some(entry => entry.saveAs === name))) throw Error('Unknown source filename');
 const rel = relative(project, destination);
 if (rel.startsWith('..') || isAbsolute(rel)) throw Error('Source destination must stay inside this repository');
 await mkdir(destination, { recursive: true });
@@ -18,7 +21,7 @@ async function hashFile(path) {
   for await (const chunk of createReadStream(path)) hash.update(chunk);
   return hash.digest('hex');
 }
-for (const entry of manifest.files) {
+for (const entry of files) {
   const path = resolve(destination, entry.saveAs);
   if (await stat(path).then(() => true, () => false)) {
     if (await hashFile(path) !== entry.sha256) throw Error('Existing source differs: ' + entry.saveAs);

@@ -1,0 +1,916 @@
+{
+  "version": 1,
+  "description": "Original clean vector paint schemes faithful to each airline's public livery design language (colours, cheatlines, typography, and simplified geometric tail motifs). Zero copied raster artwork; zero painted aircraft registrations.",
+  "schemes": {
+    "skywest": {
+      "airlineName": "SkyWest Airlines",
+      "hullBase": "#f5f7fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#dce2ea",
+          "ctrl": [[0.06, 0.78, 1.25], [0.35, 0.76, 1.25], [0.72, 0.78, 1.25], [0.98, 0.84, 1.25]]
+        }
+      ],
+      "finBase": "#0b2242",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#1c5da6",
+          "top": [[-0.18, 0.62], [0.35, 0.44], [0.85, 0.22], [1.20, 0.08]],
+          "bot": [[-0.18, 0.80], [0.38, 0.60], [0.88, 0.36], [1.20, 0.20]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#c8d1dc",
+          "top": [[-0.18, 0.81], [0.40, 0.63], [0.90, 0.40], [1.20, 0.25]],
+          "bot": [[-0.18, 0.90], [0.42, 0.72], [0.92, 0.48], [1.20, 0.33]]
+        }
+      ],
+      "titles": [
+        { "text": "SkyWest", "u": 0.29, "v": 0.36, "h": 0.20, "font": "sans-italic", "color": "#0b2242" }
+      ],
+      "nacelle": { "base": "#f4f6f9", "stripe": { "color": "#0b2242", "u0": 0.30, "u1": 0.44 } },
+      "winglet": { "base": "#0b2242", "tipColor": "#1c5da6" }
+    },
+    "horizon-alaska": {
+      "airlineName": "Horizon Air (Alaska)",
+      "hullBase": "#f6f8fb",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#012144",
+          "ctrl": [[0.68, 1.02, 1.20], [0.78, 0.68, 1.20], [0.88, 0.32, 1.15], [1.00, 0.02, 0.92]]
+        },
+        {
+          "kind": "wave",
+          "color": "#0078ae",
+          "ctrl": [[0.73, 1.02, 1.12], [0.82, 0.72, 0.92], [0.91, 0.42, 0.68], [1.00, 0.16, 0.45]]
+        }
+      ],
+      "finBase": "#012144",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#0078ae",
+          "top": [[-0.15, 0.42], [0.35, 0.28], [0.82, 0.14], [1.20, 0.04]],
+          "bot": [[-0.15, 0.64], [0.38, 0.48], [0.86, 0.34], [1.20, 0.22]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#2bb3c0",
+          "top": [[-0.15, 0.64], [0.38, 0.49], [0.86, 0.35], [1.20, 0.24]],
+          "bot": [[-0.15, 0.78], [0.40, 0.62], [0.88, 0.47], [1.20, 0.36]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#6dc067",
+          "top": [[-0.15, 0.78], [0.40, 0.63], [0.88, 0.49], [1.20, 0.38]],
+          "bot": [[-0.15, 0.89], [0.42, 0.74], [0.90, 0.60], [1.20, 0.49]]
+        }
+      ],
+      "titles": [
+        { "text": "Alaska", "u": 0.25, "v": 0.35, "h": 0.22, "font": "sans-italic", "color": "#012144" },
+        { "text": "HORIZON", "u": 0.56, "v": 0.38, "h": 0.11, "font": "sans-bold", "color": "#0078ae" }
+      ],
+      "nacelle": { "base": "#012144", "stripe": { "color": "#2bb3c0", "u0": 0.72, "u1": 0.88 } },
+      "winglet": { "base": "#012144", "tipColor": "#6dc067" }
+    },
+    "envoy-eagle": {
+      "airlineName": "Envoy Air (American Eagle)",
+      "hullBase": "#dde2e8",
+      "hullLayers": [],
+      "finBase": "#004687",
+      "finLayers": [
+        { "kind": "poly", "color": "#ffffff", "pts": [[-0.20, 0.18], [1.20, -0.06], [1.20, 0.14], [-0.20, 0.38]] },
+        { "kind": "poly", "color": "#c8102e", "pts": [[-0.20, 0.38], [1.20, 0.14], [1.20, 0.36], [-0.20, 0.60]] },
+        { "kind": "poly", "color": "#ffffff", "pts": [[-0.20, 0.60], [1.20, 0.36], [1.20, 0.54], [-0.20, 0.78]] },
+        { "kind": "poly", "color": "#c8102e", "pts": [[-0.20, 0.78], [1.20, 0.54], [1.20, 0.76], [-0.20, 1.00]] }
+      ],
+      "titles": [
+        { "text": "American Eagle", "u": 0.31, "v": 0.35, "h": 0.18, "font": "sans-bold", "color": "#2c343e" }
+      ],
+      "nacelle": { "base": "#cfd6de" },
+      "winglet": { "base": "#004687", "tipColor": "#c8102e" }
+    },
+    "hawaiian": {
+      "airlineName": "Hawaiian Airlines",
+      "hullBase": "#f7f7fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#4b1e6d",
+          "ctrl": [[0.64, 1.02, 1.22], [0.76, 0.65, 1.20], [0.87, 0.28, 1.05], [1.00, -0.02, 0.78]]
+        },
+        {
+          "kind": "wave",
+          "color": "#c6168d",
+          "ctrl": [[0.69, 1.02, 1.15], [0.80, 0.74, 0.94], [0.90, 0.44, 0.66], [1.00, 0.18, 0.42]]
+        },
+        {
+          "kind": "wave",
+          "color": "#b8c0cc",
+          "ctrl": [[0.60, 0.98, 1.05], [0.74, 0.62, 0.70], [0.86, 0.26, 0.34], [0.98, 0.04, 0.12]]
+        }
+      ],
+      "finBase": "#4b1e6d",
+      "finLayers": [
+        {
+          "kind": "roundel",
+          "color": "#c6168d",
+          "u": 0.46,
+          "v": 0.52,
+          "r": 0.34
+        },
+        {
+          "kind": "ribbon",
+          "color": "#f04e98",
+          "top": [[-0.15, 0.72], [0.35, 0.46], [0.78, 0.24], [1.20, 0.10]],
+          "bot": [[-0.15, 0.88], [0.38, 0.62], [0.82, 0.40], [1.20, 0.26]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#d6dce5",
+          "top": [[0.05, 0.96], [0.45, 0.68], [0.85, 0.44], [1.20, 0.30]],
+          "bot": [[0.14, 1.02], [0.52, 0.75], [0.90, 0.51], [1.20, 0.37]]
+        }
+      ],
+      "titles": [
+        { "text": "HAWAIIAN", "u": 0.27, "v": 0.34, "h": 0.19, "font": "sans-bold", "color": "#4b1e6d" }
+      ],
+      "nacelle": { "base": "#f4f5f8", "stripe": { "color": "#4b1e6d", "u0": 0.22, "u1": 0.34 } },
+      "winglet": { "base": "#4b1e6d", "tipColor": "#c6168d" }
+    },
+    "delta": {
+      "airlineName": "Delta Air Lines",
+      "hullBase": "#f6f8fb",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#0c1f3f",
+          "ctrl": [[0.02, 0.74, 1.30], [0.22, 0.68, 1.30], [0.52, 0.68, 1.30], [0.76, 0.74, 1.30], [0.98, 0.86, 1.30]]
+        },
+        { "kind": "cockpit-mask", "color": "#111720", "u0": 0.028, "u1": 0.082, "v": 0.39, "h": 0.13 }
+      ],
+      "finBase": "#0c1f3f",
+      "finLayers": [
+        { "kind": "poly", "color": "#9b111e", "pts": [[0.08, 1.02], [0.54, 0.16], [0.64, 1.02]] },
+        { "kind": "poly", "color": "#e31837", "pts": [[0.54, 0.16], [1.14, 0.96], [0.64, 1.02]] }
+      ],
+      "titles": [
+        { "text": "DELTA", "u": 0.24, "v": 0.33, "h": 0.21, "font": "sans-bold", "color": "#0c1f3f" }
+      ],
+      "nacelle": { "base": "#0c1f3f" },
+      "winglet": { "base": "#0c1f3f", "tipColor": "#e31837" }
+    },
+    "westjet": {
+      "airlineName": "WestJet",
+      "hullBase": "#f6f8fb",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#0a2540",
+          "pts": [[0.76, 1.20], [0.90, 0.10], [1.00, 0.10], [1.00, 1.20]]
+        },
+        {
+          "kind": "poly",
+          "color": "#00859b",
+          "pts": [[0.71, 1.20], [0.85, 0.22], [0.91, 0.22], [0.78, 1.20]]
+        }
+      ],
+      "finBase": "#0a2540",
+      "finLayers": [
+        { "kind": "poly", "color": "#00859b", "pts": [[-0.18, 0.55], [0.65, -0.14], [1.20, -0.14], [0.22, 1.02], [-0.18, 1.02]] },
+        { "kind": "emblem", "shape": "maple-leaf", "color": "#ffffff", "u": 0.50, "v": 0.50, "r": 0.33 }
+      ],
+      "titles": [
+        {
+          "u": 0.29,
+          "v": 0.34,
+          "h": 0.21,
+          "font": "sans-bold",
+          "parts": [
+            { "text": "WEST", "color": "#0a2540" },
+            { "text": "JET", "color": "#00859b" }
+          ]
+        }
+      ],
+      "nacelle": { "base": "#00859b", "stripe": { "color": "#0a2540", "u0": 0.65, "u1": 1.0 } },
+      "winglet": { "base": "#00859b", "tipColor": "#0a2540" }
+    },
+    "rouge": {
+      "airlineName": "Air Canada Rouge",
+      "hullBase": "#f7f7f9",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#8b1538",
+          "pts": [[0.73, 1.22], [0.89, 0.04], [1.02, 0.04], [1.02, 1.22]]
+        }
+      ],
+      "finBase": "#8b1538",
+      "finLayers": [
+        { "kind": "poly", "color": "#c8102e", "pts": [[-0.20, -0.15], [0.72, -0.15], [0.18, 1.02], [-0.20, 1.02]] },
+        { "kind": "emblem", "shape": "maple-leaf", "color": "#f7cfd8", "u": 0.54, "v": 0.52, "r": 0.34 }
+      ],
+      "titles": [
+        {
+          "u": 0.31,
+          "v": 0.34,
+          "h": 0.21,
+          "font": "sans-bold",
+          "parts": [
+            { "text": "Air Canada ", "color": "#23272d" },
+            { "text": "rouge", "color": "#b51234" }
+          ]
+        }
+      ],
+      "nacelle": { "base": "#8b1538" },
+      "winglet": { "base": "#b51234", "tipColor": "#8b1538" }
+    },
+    "allegiant": {
+      "airlineName": "Allegiant Air",
+      "hullBase": "#f6f8fb",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#004f9e",
+          "ctrl": [[0.04, 0.78, 1.25], [0.30, 0.68, 1.25], [0.58, 0.74, 1.25], [0.82, 0.52, 1.25], [1.00, 0.22, 1.25]]
+        },
+        {
+          "kind": "wave",
+          "color": "#0095d9",
+          "ctrl": [[0.06, 0.74, 0.80], [0.30, 0.63, 0.70], [0.58, 0.69, 0.76], [0.82, 0.46, 0.54], [1.00, 0.16, 0.25]]
+        },
+        {
+          "kind": "wave",
+          "color": "#f58220",
+          "ctrl": [[0.55, 0.84, 0.90], [0.76, 0.64, 0.72], [0.98, 0.36, 0.46]]
+        }
+      ],
+      "finBase": "#004f9e",
+      "finLayers": [
+        { "kind": "roundel", "color": "#f58220", "u": 0.78, "v": 0.82, "r": 0.34 },
+        { "kind": "emblem", "shape": "sunburst", "color": "#fdb913", "u": 0.76, "v": 0.80, "r": 0.58 }
+      ],
+      "titles": [
+        { "text": "allegiant", "u": 0.28, "v": 0.33, "h": 0.23, "font": "sans-bold", "color": "#004f9e" }
+      ],
+      "nacelle": { "base": "#004f9e", "stripe": { "color": "#f58220", "u0": 0.75, "u1": 0.92 } },
+      "winglet": { "base": "#f58220", "tipColor": "#004f9e" }
+    },
+    "jazz-express": {
+      "airlineName": "Air Canada Express (Jazz)",
+      "hullBase": "#f5f7fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#161a1f",
+          "ctrl": [[0.03, 0.76, 1.30], [0.28, 0.72, 1.30], [0.65, 0.72, 1.30], [0.98, 0.84, 1.30]]
+        },
+        { "kind": "cockpit-mask", "color": "#161a1f", "u0": 0.03, "u1": 0.092, "v": 0.38, "h": 0.14 }
+      ],
+      "finBase": "#161a1f",
+      "finLayers": [
+        {
+          "kind": "roundel",
+          "color": "#161a1f",
+          "u": 0.48,
+          "v": 0.48,
+          "r": 0.33,
+          "emblem": "maple-leaf",
+          "emblemColor": "#d81e05",
+          "emblemScale": 0.68
+        },
+        {
+          "kind": "poly",
+          "color": "#d81e05",
+          "pts": [[-0.18, -0.14], [1.20, -0.14], [1.20, -0.02], [-0.18, -0.02]]
+        }
+      ],
+      "titles": [
+        {
+          "u": 0.33,
+          "v": 0.34,
+          "h": 0.16,
+          "font": "sans-bold",
+          "parts": [
+            { "text": "AIR CANADA ", "color": "#161a1f" },
+            { "text": "EXPRESS", "color": "#d81e05" }
+          ]
+        }
+      ],
+      "nacelle": { "base": "#161a1f" },
+      "winglet": { "base": "#161a1f", "tipColor": "#d81e05" }
+    },
+    "virgin-atlantic": {
+      "airlineName": "Virgin Atlantic",
+      "hullBase": "#f8f7fa",
+      "hullLayers": [],
+      "finBase": "#a60b2b",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#cf1438",
+          "top": [[-0.18, 0.15], [0.40, 0.06], [1.20, -0.06]],
+          "bot": [[-0.18, 0.62], [0.45, 0.48], [1.20, 0.32]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#e5e8ee",
+          "top": [[0.22, 0.56], [0.55, 0.44], [0.86, 0.34]],
+          "bot": [[0.26, 0.63], [0.58, 0.51], [0.89, 0.40]]
+        }
+      ],
+      "titles": [
+        { "text": "virgin atlantic", "u": 0.28, "v": 0.35, "h": 0.21, "font": "sans-italic", "color": "#a60b2b" }
+      ],
+      "nacelle": { "base": "#a60b2b" },
+      "winglet": { "base": "#a60b2b", "tipColor": "#cf1438" }
+    },
+    "icelandair": {
+      "airlineName": "Icelandair",
+      "hullBase": "#f7f9fc",
+      "hullLayers": [],
+      "finBase": "#0b2244",
+      "finLayers": [
+        {
+          "kind": "poly",
+          "color": "#00a3e0",
+          "pts": [[-0.18, 0.68], [0.68, -0.14], [0.98, -0.14], [0.12, 1.02], [-0.18, 1.02]]
+        },
+        {
+          "kind": "poly",
+          "color": "#ffffff",
+          "pts": [[0.12, 1.02], [0.98, -0.14], [1.06, -0.14], [0.20, 1.02]]
+        }
+      ],
+      "titles": [
+        { "text": "ICELANDAIR", "u": 0.28, "v": 0.34, "h": 0.19, "font": "sans-bold", "color": "#0b2244" }
+      ],
+      "nacelle": { "base": "#00a3e0" },
+      "winglet": { "base": "#0b2244", "tipColor": "#00a3e0" }
+    },
+    "viva": {
+      "airlineName": "Viva Aerobus",
+      "hullBase": "#f7f9fa",
+      "hullLayers": [],
+      "finBase": "#009639",
+      "finLayers": [
+        { "kind": "roundel", "color": "#ffd100", "u": 0.36, "v": 0.38, "r": 0.09 },
+        { "kind": "roundel", "color": "#00a3e0", "u": 0.58, "v": 0.38, "r": 0.09 },
+        { "kind": "roundel", "color": "#e4002b", "u": 0.47, "v": 0.58, "r": 0.09 },
+        { "kind": "roundel", "color": "#ffffff", "u": 0.69, "v": 0.58, "r": 0.09 }
+      ],
+      "titles": [
+        { "text": "VIVA", "u": 0.26, "v": 0.35, "h": 0.27, "font": "sans-black", "color": "#009639" }
+      ],
+      "nacelle": { "base": "#009639" },
+      "winglet": { "base": "#009639", "tipColor": "#ffd100" }
+    },
+    "avianca": {
+      "airlineName": "Avianca El Salvador",
+      "hullBase": "#f7f8fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#d91023",
+          "ctrl": [[0.76, 1.05, 1.18], [0.86, 0.58, 0.96], [0.98, 0.08, 0.64]]
+        }
+      ],
+      "finBase": "#d91023",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#9e0b1c",
+          "top": [[-0.18, 0.52], [0.35, 0.36], [0.85, 0.14], [1.20, -0.04]],
+          "bot": [[-0.18, 1.02], [0.45, 0.78], [0.95, 0.52], [1.20, 0.36]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#ffffff",
+          "top": [[-0.18, 0.50], [0.35, 0.34], [0.85, 0.12], [1.20, -0.06]],
+          "bot": [[-0.18, 0.54], [0.36, 0.38], [0.86, 0.16], [1.20, -0.02]]
+        }
+      ],
+      "titles": [
+        { "text": "Avianca", "u": 0.26, "v": 0.34, "h": 0.22, "font": "sans-bold", "color": "#d91023" }
+      ],
+      "nacelle": { "base": "#f5f6f8", "stripe": { "color": "#d91023", "u0": 0.25, "u1": 0.40 } },
+      "winglet": { "base": "#d91023", "tipColor": "#9e0b1c" }
+    },
+    "ups": {
+      "airlineName": "UPS Airlines",
+      "freighter": true,
+      "hullBase": "#f6f7f9",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#351c15",
+          "pts": [[0.56, 1.28], [0.76, -0.08], [1.02, -0.08], [1.02, 1.28]]
+        },
+        {
+          "kind": "wave",
+          "color": "#ffb500",
+          "ctrl": [[0.53, 1.18, 1.26], [0.64, 0.56, 0.65], [0.75, -0.08, 0.01], [0.88, -0.08, -0.02]]
+        }
+      ],
+      "finBase": "#351c15",
+      "finLayers": [
+        { "kind": "emblem", "shape": "shield-outline", "color": "#ffb500", "u": 0.48, "v": 0.48, "r": 0.34 },
+        { "kind": "fin-text", "text": "UPS", "u": 0.48, "v": 0.52, "h": 0.20, "font": "sans-black", "color": "#ffb500" }
+      ],
+      "titles": [
+        { "text": "Worldwide Services", "u": 0.28, "v": 0.38, "h": 0.11, "font": "sans-bold", "color": "#351c15" }
+      ],
+      "nacelle": { "base": "#f4f5f7" },
+      "winglet": { "base": "#351c15", "tipColor": "#ffb500" }
+    },
+    "fedex": {
+      "airlineName": "FedEx Express",
+      "freighter": true,
+      "hullBase": "#f7f8fa",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#4d148c",
+          "pts": [[0.75, 1.25], [0.86, -0.06], [1.02, -0.06], [1.02, 1.25]]
+        }
+      ],
+      "finBase": "#4d148c",
+      "finLayers": [],
+      "titles": [
+        {
+          "u": 0.28,
+          "v": 0.36,
+          "h": 0.28,
+          "font": "sans-black",
+          "parts": [
+            { "text": "Fed", "color": "#4d148c" },
+            { "text": "Ex", "color": "#ff6200" }
+          ]
+        }
+      ],
+      "nacelle": { "base": "#4d148c" },
+      "winglet": { "base": "#4d148c", "tipColor": "#ff6200" }
+    },
+    "air-china-cargo": {
+      "airlineName": "Air China Cargo",
+      "freighter": true,
+      "hullBase": "#f5f7fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#d8dee6",
+          "ctrl": [[0.04, 0.74, 1.28], [0.50, 0.72, 1.28], [0.98, 0.82, 1.28]]
+        },
+        { "kind": "poly", "color": "#00549f", "pts": [[0.06, 0.52], [0.94, 0.52], [0.96, 0.56], [0.05, 0.56]] },
+        { "kind": "poly", "color": "#007bc2", "pts": [[0.07, 0.58], [0.93, 0.58], [0.95, 0.61], [0.06, 0.61]] }
+      ],
+      "finBase": "#f5f7fa",
+      "finLayers": [
+        { "kind": "emblem", "shape": "phoenix-swirl", "color": "#d71920", "u": 0.50, "v": 0.50, "r": 0.36 }
+      ],
+      "titles": [
+        {
+          "u": 0.33,
+          "v": 0.32,
+          "h": 0.17,
+          "font": "sans-bold",
+          "parts": [
+            { "text": "AIR CHINA ", "color": "#003a70" },
+            { "text": "CARGO", "color": "#d71920" }
+          ]
+        }
+      ],
+      "nacelle": { "base": "#eaeef3", "stripe": { "color": "#00549f", "u0": 0.32, "u1": 0.44 } },
+      "winglet": { "base": "#00549f", "tipColor": "#d71920" }
+    },
+    "iberia": {
+      "airlineName": "Iberia",
+      "hullBase": "#f8f8fa",
+      "hullLayers": [],
+      "finBase": "#c8102e",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#f6be00",
+          "top": [[-0.18, 0.58], [0.35, 0.42], [0.85, 0.18], [1.20, 0.02]],
+          "bot": [[-0.18, 0.88], [0.42, 0.68], [0.92, 0.42], [1.20, 0.26]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#9e0b22",
+          "top": [[-0.18, 0.86], [0.42, 0.66], [0.92, 0.40], [1.20, 0.24]],
+          "bot": [[-0.18, 1.04], [0.48, 0.86], [0.98, 0.62], [1.20, 0.48]]
+        }
+      ],
+      "titles": [
+        { "text": "IBERIA", "u": 0.25, "v": 0.34, "h": 0.21, "font": "sans-bold", "color": "#c8102e" }
+      ],
+      "nacelle": { "base": "#f6f6f8", "stripe": { "color": "#c8102e", "u0": 0.72, "u1": 0.90 } },
+      "winglet": { "base": "#c8102e", "tipColor": "#f6be00" }
+    },
+    "sas": {
+      "airlineName": "SAS Scandinavian Airlines",
+      "hullBase": "#f2f4f8",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#000099",
+          "pts": [[0.74, 1.28], [0.85, -0.05], [1.02, -0.05], [1.02, 1.28]]
+        }
+      ],
+      "finBase": "#000099",
+      "finLayers": [
+        { "kind": "fin-text", "text": "SAS", "u": 0.50, "v": 0.76, "h": 0.18, "font": "sans-bold", "color": "#d8dfe8" }
+      ],
+      "titles": [
+        { "text": "SAS", "u": 0.24, "v": 0.34, "h": 0.27, "font": "sans-bold", "color": "#8c96a6" },
+        { "text": "SCANDINAVIAN", "u": 0.46, "v": 0.37, "h": 0.10, "font": "sans-bold", "color": "#000099" }
+      ],
+      "nacelle": { "base": "#000099", "stripe": { "color": "#d8dfe8", "u0": 0.12, "u1": 0.22 } },
+      "winglet": { "base": "#000099" }
+    },
+    "amerijet": {
+      "airlineName": "Amerijet International",
+      "freighter": true,
+      "hullBase": "#f6f8fb",
+      "hullLayers": [
+        {
+          "kind": "poly",
+          "color": "#004b9b",
+          "pts": [[0.68, 0.95], [0.85, 0.02], [0.94, 0.02], [0.77, 0.95]]
+        },
+        {
+          "kind": "poly",
+          "color": "#d21034",
+          "pts": [[0.78, 0.95], [0.94, 0.05], [1.01, 0.05], [0.86, 0.95]]
+        }
+      ],
+      "finBase": "#004b9b",
+      "finLayers": [
+        { "kind": "poly", "color": "#ffffff", "pts": [[-0.18, 0.52], [1.20, 0.18], [1.20, 0.30], [-0.18, 0.64]] },
+        { "kind": "poly", "color": "#d21034", "pts": [[-0.18, 0.64], [1.20, 0.30], [1.20, 0.52], [-0.18, 0.86]] }
+      ],
+      "titles": [
+        { "text": "AMERIJET", "u": 0.30, "v": 0.36, "h": 0.24, "font": "sans-black", "color": "#004b9b" }
+      ],
+      "nacelle": { "base": "#004b9b", "stripe": { "color": "#d21034", "u0": 0.68, "u1": 0.84 } },
+      "winglet": { "base": "#004b9b", "tipColor": "#d21034" }
+    },
+    "turkish": {
+      "airlineName": "Turkish Airlines",
+      "hullBase": "#f7f8fa",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#cfd5dd",
+          "ctrl": [[0.54, 1.05, 1.25], [0.70, 0.68, 1.22], [0.84, 0.42, 0.95], [0.98, 0.28, 0.72]]
+        }
+      ],
+      "finBase": "#c8102e",
+      "finLayers": [
+        {
+          "kind": "roundel",
+          "color": "#ffffff",
+          "u": 0.48,
+          "v": 0.48,
+          "r": 0.33,
+          "emblem": "bird-glide",
+          "emblemColor": "#c8102e",
+          "emblemScale": 0.72
+        }
+      ],
+      "titles": [
+        { "text": "TURKISH AIRLINES", "u": 0.31, "v": 0.33, "h": 0.16, "font": "sans-bold", "color": "#10203b" }
+      ],
+      "nacelle": { "base": "#f5f6f8", "stripe": { "color": "#c8102e", "u0": 0.20, "u1": 0.30 } },
+      "winglet": { "base": "#c8102e", "tipColor": "#ffffff" }
+    },
+    "british-airways": {
+      "airlineName": "British Airways",
+      "hullBase": "#f7f8fb",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#071d49",
+          "ctrl": [[0.02, 0.68, 1.30], [0.28, 0.64, 1.30], [0.64, 0.64, 1.30], [0.88, 0.72, 1.30], [1.00, 0.84, 1.30]]
+        },
+        {
+          "kind": "poly",
+          "color": "#d00027",
+          "pts": [[0.10, 0.54], [0.16, 0.52], [0.15, 0.55], [0.09, 0.57]]
+        }
+      ],
+      "finBase": "#071d49",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#ffffff",
+          "top": [[-0.18, 0.24], [0.35, 0.16], [0.85, 0.30], [1.20, 0.44]],
+          "bot": [[-0.18, 0.62], [0.38, 0.52], [0.88, 0.68], [1.20, 0.82]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#d00027",
+          "top": [[-0.18, 0.34], [0.36, 0.25], [0.86, 0.40], [1.20, 0.54]],
+          "bot": [[-0.18, 0.52], [0.37, 0.42], [0.87, 0.58], [1.20, 0.72]]
+        }
+      ],
+      "titles": [
+        { "text": "BRITISH AIRWAYS", "u": 0.29, "v": 0.32, "h": 0.15, "font": "serif-bold", "color": "#071d49" }
+      ],
+      "nacelle": { "base": "#071d49" },
+      "winglet": { "base": "#071d49", "tipColor": "#d00027" }
+    },
+    "finnair": {
+      "airlineName": "Finnair",
+      "hullBase": "#f9fafc",
+      "hullLayers": [],
+      "finBase": "#f9fafc",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#0b1560",
+          "top": [[0.18, 0.36], [0.46, 0.26], [0.82, 0.22], [1.05, 0.22]],
+          "bot": [[0.14, 0.48], [0.44, 0.38], [0.80, 0.34], [1.02, 0.34]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#0b1560",
+          "top": [[0.18, 0.36], [0.28, 0.58], [0.36, 0.84]],
+          "bot": [[0.30, 0.36], [0.40, 0.58], [0.48, 0.84]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#0b1560",
+          "top": [[0.28, 0.54], [0.54, 0.48], [0.78, 0.46]],
+          "bot": [[0.26, 0.64], [0.52, 0.58], [0.75, 0.56]]
+        }
+      ],
+      "titles": [
+        { "text": "FINNAIR", "u": 0.26, "v": 0.33, "h": 0.22, "font": "sans-bold", "color": "#0b1560" }
+      ],
+      "nacelle": { "base": "#f8fafc" },
+      "winglet": { "base": "#f9fafc", "tipColor": "#0b1560" }
+    },
+    "air-france": {
+      "airlineName": "Air France",
+      "hullBase": "#f8f9fb",
+      "hullLayers": [],
+      "finBase": "#f8f9fb",
+      "finLayers": [
+        { "kind": "poly", "color": "#051039", "pts": [[0.06, 1.02], [0.46, -0.10], [0.58, -0.10], [0.18, 1.02]] },
+        { "kind": "poly", "color": "#051039", "pts": [[0.24, 1.02], [0.64, -0.10], [0.74, -0.10], [0.34, 1.02]] },
+        { "kind": "poly", "color": "#0c2d83", "pts": [[0.40, 1.02], [0.80, -0.10], [0.88, -0.10], [0.48, 1.02]] },
+        { "kind": "poly", "color": "#e1000f", "pts": [[0.56, 1.02], [0.96, -0.10], [1.10, -0.10], [0.70, 1.02]] }
+      ],
+      "titles": [
+        { "text": "AIR FRANCE", "u": 0.27, "v": 0.33, "h": 0.18, "font": "sans-bold", "color": "#051039" }
+      ],
+      "nacelle": { "base": "#f6f8fb" },
+      "winglet": { "base": "#f8f9fb", "tipColor": "#e1000f" }
+    },
+    "bahamasair": {
+      "airlineName": "Bahamasair",
+      "hullBase": "#f7f9fb",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#00a3ad",
+          "ctrl": [[0.64, 1.05, 1.22], [0.78, 0.66, 1.15], [0.92, 0.28, 0.88], [1.00, 0.08, 0.68]]
+        },
+        {
+          "kind": "wave",
+          "color": "#ffc72c",
+          "ctrl": [[0.68, 1.05, 1.14], [0.81, 0.72, 0.86], [0.94, 0.38, 0.56], [1.00, 0.20, 0.40]]
+        }
+      ],
+      "finBase": "#00a3ad",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#ffc72c",
+          "top": [[-0.18, 0.42], [0.38, 0.28], [0.88, 0.12], [1.20, 0.00]],
+          "bot": [[-0.18, 0.66], [0.42, 0.50], [0.92, 0.34], [1.20, 0.22]]
+        },
+        {
+          "kind": "ribbon",
+          "color": "#14181f",
+          "top": [[-0.18, 0.66], [0.42, 0.50], [0.92, 0.34], [1.20, 0.22]],
+          "bot": [[-0.18, 0.80], [0.44, 0.64], [0.94, 0.48], [1.20, 0.36]]
+        }
+      ],
+      "titles": [
+        { "text": "Bahamasair", "u": 0.29, "v": 0.34, "h": 0.20, "font": "sans-italic", "color": "#0d274d" }
+      ],
+      "nacelle": { "base": "#00a3ad", "stripe": { "color": "#ffc72c", "u0": 0.68, "u1": 0.85 } },
+      "winglet": { "base": "#00a3ad", "tipColor": "#ffc72c" }
+    },
+    "atlas-air": {
+      "airlineName": "Atlas Air",
+      "freighter": true,
+      "hullBase": "#f6f8fb",
+      "hullLayers": [],
+      "finBase": "#0a2240",
+      "finLayers": [
+        {
+          "kind": "roundel",
+          "color": "#0a2240",
+          "u": 0.48,
+          "v": 0.48,
+          "r": 0.35,
+          "emblem": "globe-meridian",
+          "emblemColor": "#d4a017",
+          "emblemScale": 0.78
+        }
+      ],
+      "titles": [
+        { "text": "ATLAS AIR", "u": 0.24, "v": 0.28, "h": 0.16, "font": "serif-bold", "color": "#0a2240" }
+      ],
+      "nacelle": { "base": "#0a2240", "stripe": { "color": "#d4a017", "u0": 0.14, "u1": 0.22 } },
+      "winglet": { "base": "#0a2240", "tipColor": "#d4a017" }
+    },
+    "kalitta": {
+      "airlineName": "Kalitta Air",
+      "freighter": true,
+      "hullBase": "#f6f7f9",
+      "hullLayers": [
+        { "kind": "poly", "color": "#b5121b", "pts": [[0.04, 0.54], [0.80, 0.54], [0.92, 0.02], [0.98, 0.02], [0.85, 0.61], [0.03, 0.61]] },
+        { "kind": "poly", "color": "#d4af37", "pts": [[0.04, 0.61], [0.85, 0.61], [0.98, 0.05], [1.01, 0.05], [0.88, 0.65], [0.04, 0.65]] },
+        { "kind": "poly", "color": "#1e2228", "pts": [[0.05, 0.65], [0.88, 0.65], [1.01, 0.10], [1.02, 0.16], [0.90, 0.69], [0.05, 0.69]] }
+      ],
+      "finBase": "#f6f7f9",
+      "finLayers": [
+        { "kind": "poly", "color": "#b5121b", "pts": [[-0.18, 0.68], [0.70, -0.14], [0.96, -0.14], [0.08, 1.02], [-0.18, 1.02]] },
+        { "kind": "poly", "color": "#d4af37", "pts": [[0.08, 1.02], [0.96, -0.14], [1.08, -0.14], [0.20, 1.02]] },
+        { "kind": "poly", "color": "#1e2228", "pts": [[0.20, 1.02], [1.08, -0.14], [1.20, -0.14], [0.32, 1.02]] }
+      ],
+      "titles": [
+        { "text": "KALITTA AIR", "u": 0.27, "v": 0.34, "h": 0.17, "font": "serif-bold", "color": "#b5121b" }
+      ],
+      "nacelle": { "base": "#f4f5f7", "stripe": { "color": "#b5121b", "u0": 0.35, "u1": 0.50 } },
+      "winglet": { "base": "#b5121b", "tipColor": "#d4af37" }
+    },
+    "azul": {
+      "airlineName": "Azul Brazilian Airlines",
+      "hullBase": "#f7f9fc",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#009cde",
+          "ctrl": [[0.03, 0.72, 1.28], [0.35, 0.68, 1.28], [0.72, 0.68, 1.28], [0.98, 0.80, 1.28]]
+        }
+      ],
+      "finBase": "#0b2244",
+      "finLayers": [
+        { "kind": "poly", "color": "#009cde", "pts": [[0.08, 0.25], [0.58, 0.12], [0.46, 0.52], [0.10, 0.56]] },
+        { "kind": "poly", "color": "#009b3a", "pts": [[0.46, 0.52], [0.88, 0.32], [0.82, 0.76], [0.36, 0.84]] },
+        { "kind": "poly", "color": "#fedf00", "pts": [[0.52, 0.38], [0.78, 0.28], [0.70, 0.58], [0.46, 0.52]] },
+        { "kind": "poly", "color": "#5bc2e7", "pts": [[0.14, 0.58], [0.46, 0.52], [0.36, 0.88], [0.12, 0.86]] }
+      ],
+      "titles": [
+        { "text": "Azul", "u": 0.23, "v": 0.33, "h": 0.24, "font": "sans-bold", "color": "#0b2244" }
+      ],
+      "nacelle": { "base": "#009cde" },
+      "winglet": { "base": "#0b2244", "tipColor": "#009cde" }
+    },
+    "fiji": {
+      "airlineName": "Fiji Airways",
+      "hullBase": "#f8f6f2",
+      "hullLayers": [],
+      "finBase": "#381e14",
+      "finLayers": [
+        { "kind": "poly", "color": "#b87a4b", "pts": [[-0.18, 0.26], [1.20, 0.26], [1.20, 0.36], [-0.18, 0.36]] },
+        { "kind": "poly", "color": "#e8dfd5", "pts": [[-0.18, 0.62], [1.20, 0.62], [1.20, 0.70], [-0.18, 0.70]] },
+        {
+          "kind": "roundel",
+          "color": "#e8dfd5",
+          "u": 0.48,
+          "v": 0.49,
+          "r": 0.24
+        },
+        {
+          "kind": "roundel",
+          "color": "#381e14",
+          "u": 0.48,
+          "v": 0.49,
+          "r": 0.16
+        },
+        {
+          "kind": "roundel",
+          "color": "#b87a4b",
+          "u": 0.48,
+          "v": 0.49,
+          "r": 0.08
+        }
+      ],
+      "titles": [
+        { "text": "FIJI", "u": 0.24, "v": 0.34, "h": 0.23, "font": "serif-bold", "color": "#381e14" }
+      ],
+      "nacelle": { "base": "#381e14", "stripe": { "color": "#b87a4b", "u0": 0.18, "u1": 0.32 } },
+      "winglet": { "base": "#381e14", "tipColor": "#b87a4b" }
+    },
+    "hainan": {
+      "airlineName": "Hainan Airlines",
+      "hullBase": "#f8f7f5",
+      "hullLayers": [
+        {
+          "kind": "wave",
+          "color": "#d4af37",
+          "ctrl": [[0.62, 1.02, 1.12], [0.78, 0.68, 0.78], [0.96, 0.25, 0.38]]
+        }
+      ],
+      "finBase": "#c8102e",
+      "finLayers": [
+        {
+          "kind": "ribbon",
+          "color": "#f6be00",
+          "top": [[-0.18, 0.56], [0.40, 0.34], [0.90, 0.16], [1.20, 0.08]],
+          "bot": [[-0.18, 0.80], [0.45, 0.58], [0.95, 0.38], [1.20, 0.28]]
+        },
+        { "kind": "roundel", "color": "#fff3c4", "u": 0.45, "v": 0.32, "r": 0.16 }
+      ],
+      "titles": [
+        { "text": "HAINAN AIRLINES", "u": 0.30, "v": 0.33, "h": 0.15, "font": "sans-bold", "color": "#c8102e" }
+      ],
+      "nacelle": { "base": "#c8102e", "stripe": { "color": "#f6be00", "u0": 0.18, "u1": 0.30 } },
+      "winglet": { "base": "#c8102e", "tipColor": "#f6be00" }
+    },
+    "volaris-cr": {
+      "airlineName": "Volaris Costa Rica",
+      "hullBase": "#f7f8fa",
+      "hullLayers": [],
+      "finBase": "#14181f",
+      "finLayers": [
+        { "kind": "poly", "color": "#a61c8c", "pts": [[0.22, 0.26], [0.46, 0.26], [0.46, 0.46], [0.22, 0.46]] },
+        { "kind": "poly", "color": "#00a3e0", "pts": [[0.48, 0.18], [0.72, 0.18], [0.72, 0.38], [0.48, 0.38]] },
+        { "kind": "poly", "color": "#78be20", "pts": [[0.48, 0.40], [0.72, 0.40], [0.72, 0.60], [0.48, 0.60]] },
+        { "kind": "poly", "color": "#e4002b", "pts": [[0.22, 0.48], [0.46, 0.48], [0.46, 0.68], [0.22, 0.68]] },
+        { "kind": "poly", "color": "#ffd100", "pts": [[0.36, 0.64], [0.60, 0.64], [0.60, 0.82], [0.36, 0.82]] }
+      ],
+      "titles": [
+        { "text": "volaris", "u": 0.27, "v": 0.35, "h": 0.24, "font": "sans-bold", "color": "#14181f" }
+      ],
+      "nacelle": { "base": "#f4f6f8", "stripe": { "color": "#a61c8c", "u0": 0.68, "u1": 0.88 } },
+      "winglet": { "base": "#14181f", "tipColor": "#a61c8c" }
+    }
+  },
+  "liveries": [
+    { "id": "crj2-skw-lv", "operator": "SKW", "type": "CRJ2", "scheme": "skywest" },
+    { "id": "e75l-qxe-lv", "operator": "QXE", "type": "E75L", "scheme": "horizon-alaska" },
+    { "id": "e75l-eny-lv", "operator": "ENY", "type": "E75L", "scheme": "envoy-eagle" },
+    { "id": "a332-asa-lv", "operator": "ASA", "type": "A332", "scheme": "hawaiian" },
+    { "id": "b789-asa-lv", "operator": "ASA", "type": "B789", "scheme": "hawaiian" },
+    { "id": "a21n-asa-lv", "operator": "ASA", "type": "A21N", "scheme": "hawaiian" },
+    { "id": "a359-dal-lv", "operator": "DAL", "type": "A359", "scheme": "delta" },
+    { "id": "b738-wja-lv", "operator": "WJA", "type": "B738", "scheme": "westjet" },
+    { "id": "b38m-wja-lv", "operator": "WJA", "type": "B38M", "scheme": "westjet" },
+    { "id": "b38m-rou-lv", "operator": "ROU", "type": "B38M", "scheme": "rouge" },
+    { "id": "a321-rou-lv", "operator": "ROU", "type": "A321", "scheme": "rouge" },
+    { "id": "b38m-aay-lv", "operator": "AAY", "type": "B38M", "scheme": "allegiant" },
+    { "id": "crj9-jza-lv", "operator": "JZA", "type": "CRJ9", "scheme": "jazz-express" },
+    { "id": "e75l-jza-lv", "operator": "JZA", "type": "E75L", "scheme": "jazz-express" },
+    { "id": "a35k-vir-lv", "operator": "VIR", "type": "A35K", "scheme": "virgin-atlantic" },
+    { "id": "a21n-ice-lv", "operator": "ICE", "type": "A21N", "scheme": "icelandair" },
+    { "id": "b38m-ice-lv", "operator": "ICE", "type": "B38M", "scheme": "icelandair" },
+    { "id": "a21n-viv-lv", "operator": "VIV", "type": "A21N", "scheme": "viva" },
+    { "id": "a320-viv-lv", "operator": "VIV", "type": "A320", "scheme": "viva" },
+    { "id": "a20n-tai-lv", "operator": "TAI", "type": "A20N", "scheme": "avianca" },
+    { "id": "b752-ups-lv", "operator": "UPS", "type": "B752", "scheme": "ups" },
+    { "id": "b752-fdx-lv", "operator": "FDX", "type": "B752", "scheme": "fedex" },
+    { "id": "b77l-cao-lv", "operator": "CAO", "type": "B77L", "scheme": "air-china-cargo" },
+    { "id": "b744-cao-lv", "operator": "CAO", "type": "B744", "scheme": "air-china-cargo", "titles": [
+      {
+        "u": 0.24,
+        "v": 0.24,
+        "h": 0.14,
+        "font": "sans-bold",
+        "parts": [
+          { "text": "AIR CHINA ", "color": "#003a70" },
+          { "text": "CARGO", "color": "#d71920" }
+        ]
+      }
+    ]},
+    { "id": "a332-ibe-lv", "operator": "IBE", "type": "A332", "scheme": "iberia" },
+    { "id": "a333-sas-lv", "operator": "SAS", "type": "A333", "scheme": "sas" },
+    { "id": "b763-ajt-lv", "operator": "AJT", "type": "B763", "scheme": "amerijet" },
+    { "id": "b77w-thy-lv", "operator": "THY", "type": "B77W", "scheme": "turkish" },
+    { "id": "b789-thy-lv", "operator": "THY", "type": "B789", "scheme": "turkish" },
+    { "id": "b78x-baw-lv", "operator": "BAW", "type": "B78X", "scheme": "british-airways" },
+    { "id": "a35k-baw-lv", "operator": "BAW", "type": "A35K", "scheme": "british-airways" },
+    { "id": "a359-fin-lv", "operator": "FIN", "type": "A359", "scheme": "finnair" },
+    { "id": "a359-afr-lv", "operator": "AFR", "type": "A359", "scheme": "air-france" },
+    { "id": "b737-bhs-lv", "operator": "BHS", "type": "B737", "scheme": "bahamasair" },
+    { "id": "b744-gti-lv", "operator": "GTI", "type": "B744", "scheme": "atlas-air" },
+    { "id": "b744-cks-lv", "operator": "CKS", "type": "B744", "scheme": "kalitta", "titles": [
+      { "text": "KALITTA AIR", "u": 0.24, "v": 0.26, "h": 0.14, "font": "serif-bold", "color": "#b5121b" }
+    ]},
+    { "id": "b77l-cks-lv", "operator": "CKS", "type": "B77L", "scheme": "kalitta" },
+    { "id": "a332-azu-lv", "operator": "AZU", "type": "A332", "scheme": "azul" },
+    { "id": "a359-fji-lv", "operator": "FJI", "type": "A359", "scheme": "fiji" },
+    { "id": "b789-chh-lv", "operator": "CHH", "type": "B789", "scheme": "hainan" },
+    { "id": "a20n-voc-lv", "operator": "VOC", "type": "A20N", "scheme": "volaris-cr" }
+  ]
+}

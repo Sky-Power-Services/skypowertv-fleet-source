@@ -1,0 +1,496 @@
+{
+ "note": "Prepared, not served yet: publish with the release that serves these files.",
+ "assets": {
+  "b462-afr": {
+   "label": "B462 AirFrance",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Heiko Schulz",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/Bae146-200/Bae146-200-AirFrance.xml",
+    "AI/Aircraft/Bae146-200/Models/bae146-200.ac",
+    "AI/Aircraft/Bae146-200/Textures/AirFrance/bae146200.rgb"
+   ],
+   "files": {
+    "assets/b462-afr/b462-afr-lod0.bin": "18cd5eafce5f3e9765e957f01ab091aade2516499c23ead417d414b2067f6486",
+    "assets/b462-afr/b462-afr-lod0.gltf": "7489e33a572285a544f45bfa56a7c1551a92f6faef0107d16fc59bece642357a",
+    "assets/b462-afr/b462-afr-lod1.bin": "5225ea2fb4444f6de56def29f51c62439b250734610498991a7da5d054e5fea1",
+    "assets/b462-afr/b462-afr-lod1.gltf": "85f69d78f02ee8aec2d5bbbd8e142938cd7269225111ef4c6c3970a74a05e24b",
+    "assets/b462-afr/paint0.1024.ktx2": "1593247b8c99c3bde64f19b8dbd8edac3d9477c1bae987d3428f89a065d452bd",
+    "assets/b462-afr/paint0.512.ktx2": "cc13a5cdf6660fde13248c509a386a7710d96efb9d35619d65246b36009579bf"
+   }
+  },
+  "b462-dlh": {
+   "label": "B462 Lufthansa",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Heiko Schulz",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/Bae146-200/Bae146-200-Lufthansa.xml",
+    "AI/Aircraft/Bae146-200/Models/bae146-200.ac",
+    "AI/Aircraft/Bae146-200/Textures/Lufthansa/bae146200.rgb"
+   ],
+   "files": {
+    "assets/b462-dlh/paint0.1024.ktx2": "183ca5c03be732f236fce0683634c117eb7c94585ebeb91bc0c3584bbf72459a",
+    "assets/b462-dlh/paint0.512.ktx2": "3673be9a76458a27839c608709be89e0e26664c8db5d5f8aaa8f8000454f1ea1"
+   }
+  },
+  "b463-bel": {
+   "label": "B463 Brussels",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Yves (Ian) Tolosa",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/BAE146-300/BAE146-300-Brussels.xml",
+    "AI/Aircraft/BAE146-300/Models/BAE146-300.ac",
+    "AI/Aircraft/BAE146-300/Textures/Brussels/BEA146-300-tex.png"
+   ],
+   "files": {
+    "assets/b463-bel/b463-bel-lod0.bin": "48c359ef3a30ec991c960cd343b8fc46c54de956a81904ad055e7573ce73cf2f",
+    "assets/b463-bel/b463-bel-lod0.gltf": "b3f1ec8463b75e48de6e258cc361a4abb910a41ee250e2279094b698502099fa",
+    "assets/b463-bel/b463-bel-lod1.bin": "b80bed40e640faf8b1fbd0511897049fae87804382563bdea7097f7b4bff520b",
+    "assets/b463-bel/b463-bel-lod1.gltf": "a2b9e0928b00a07fa764c659346932b03e544ca025b8c271a5117b715218b5ca",
+    "assets/b463-bel/paint0.1024.ktx2": "ddb325c6483464b0e55a369a5da5ebfd8b899e7a52450ed0a899a0a7bfd78b77",
+    "assets/b463-bel/paint0.512.ktx2": "63548ccdd2c7bc097592fd0a18b7035e61fdd26d7bb5f97aa22018048214c6c6"
+   }
+  },
+  "b463-swr": {
+   "label": "B463 Swiss",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Yves (Ian) Tolosa",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/BAE146-300/BAE146-300-Swiss.xml",
+    "AI/Aircraft/BAE146-300/Models/BAE146-300.ac",
+    "AI/Aircraft/BAE146-300/Textures/Swiss/BEA146-300-tex.png"
+   ],
+   "files": {
+    "assets/b463-swr/paint0.1024.ktx2": "bbb63d3f8f219a6e928114c86def0d77dcce74721da30f2fb84daeab0437c1ad",
+    "assets/b463-swr/paint0.512.ktx2": "c9abfdc165b248b82345fb213423cc241f3cdefc943df0d070115cd0efcc1a69"
+   }
+  },
+  "c208-fdx": {
+   "label": "C208 FedEx",
+   "licence": "GPL-2.0-only",
+   "repo": "https://svn.code.sf.net/p/flightgear/fgaddon",
+   "rev": "21990",
+   "authors": [
+    "ePilot",
+    "D-ECHO",
+    "Emmanuel Barranger"
+   ],
+   "sources": [
+    "Aircraft/Cessna-208B/C208B-set.xml",
+    "Aircraft/Cessna-208B/C208B-main.xml",
+    "Aircraft/Cessna-208B/COPYING",
+    "Aircraft/Cessna-208B/Models/Liveries/FedEx.xml",
+    "Aircraft/Cessna-208B/Models/C208B.xml",
+    "Aircraft/Cessna-208B/Models/Exterior.ac",
+    "Aircraft/Cessna-208B/Models/gear.xml",
+    "Aircraft/Cessna-208B/Models/gear.ac",
+    "Aircraft/Cessna-208B/Models/cargo_pod.xml",
+    "Aircraft/Cessna-208B/Models/cargo_pod.ac",
+    "Aircraft/Cessna-208B/Models/Liveries/FedEx.png",
+    "Aircraft/Cessna-208B/Models/exterior_placards.png",
+    "Aircraft/Cessna-208B/Models/c208b.png",
+    "Aircraft/Cessna-208B/Models/propblurdisc.png"
+   ],
+   "files": {
+    "assets/c208-fdx/c208-fdx-lod0.bin": "d636e3f1b74db54c2ba01e87327790d3db8dd9392bbeb2ca0c15d2ba0a7557a1",
+    "assets/c208-fdx/c208-fdx-lod0.gltf": "1a6943cae2a8dc5e20d0197f37eb817bea6d0e33256eb1922edf8e55920cb22e",
+    "assets/c208-fdx/c208-fdx-lod1.bin": "c0bc7fe3d9dcd3bcf47d639f60c552ef9cc4bffeeca9050ed7b00011fd132e41",
+    "assets/c208-fdx/c208-fdx-lod1.gltf": "7fa451e2fedb6d2c3d6555b913ee92eca96ee7c28f5293c16df516634262d9c9",
+    "assets/c208-fdx/paint0.1024.ktx2": "ca3e626e59ef6fb42be43e12284047f75bbcd0a13af4e94141c0c510a1dcca2e",
+    "assets/c208-fdx/paint0.512.ktx2": "84d61ce4125acddcdd8ed6407ffd71d15c64cf20169c4334ff1cbcee1801b8b6",
+    "assets/c208-fdx/paint1.1024.ktx2": "f8cae6e6b98fad6d6a26af23715d38ab74290f545f70c0545389d0e8150eea9e",
+    "assets/c208-fdx/paint1.512.ktx2": "e2c9bd93988a1bfe6d237d344a90d61458f8fbec1555ed1ecee47d4ad71958a2",
+    "assets/c208-fdx/paint2.1024.ktx2": "df03add7a69cd0911c111615f0c87a0e186861063fe9e70556dbb6c265045fd8",
+    "assets/c208-fdx/paint2.512.ktx2": "f23f2aa46261e9052115e94fbe94c488e08e304b6e602fae173710b16eb7d030",
+    "assets/c208-fdx/paint3.1024.ktx2": "1861f740e6439d486bedaf5f0b78f375f82c425dc5c2665e9312e353532f566d",
+    "assets/c208-fdx/paint3.512.ktx2": "6d6230df0e1c3e0173b9b4f9a59b21e1b2342d403c72b577053a2a0d32e8f719"
+   }
+  },
+  "a321-ibe-gx": {
+   "label": "Airbus A321ceo",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Brett Harrison",
+    "Yves Tolosa-Joas",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A321/A321-Iberia.xml",
+    "AI/Aircraft/A321/A321-main.xml",
+    "AI/Aircraft/A321/Models/A321.ac",
+    "AI/Aircraft/A321/Textures/Iberia/A321-tex.png"
+   ],
+   "files": {
+    "liveries/a321-ibe-gx-2.256.ktx2": "493a85c9f4b8ad35a2f54fb9a29175fb13d215574ac4119d36a6bfee40cf7d53",
+    "liveries/a321-ibe-gx-2.512.ktx2": "e5e0d9b20a89fda532dbd3d5eef2f71335ee961e3b2e3a6318a6d977f821d35a",
+    "liveries/a321-ibe-gx.1024.ktx2": "169fb1ca174197a321ba6b7fabcc0be5b5381a41b4685e477354b96c23ffce8e",
+    "liveries/a321-ibe-gx.512.ktx2": "6f995a46a6bbd81375871aaf21f790850858f9c50ec25cde4a45d68c1cd9632a"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/Bombbird2001/A320Family",
+     "rev": "f30d0f9c5d35072f1ffa0a45cd0dadcc3fe4a9e3",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a332-qfa-gx": {
+   "label": "Airbus A330-200 · Rolls-Royce",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "3D Model Innis Cunningham, UV map liveries Brett Harrison",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A332/A332-Qantas.xml",
+    "AI/Aircraft/A332/A332-main.xml",
+    "AI/Aircraft/A332/Models/A332.ac",
+    "AI/Aircraft/A332/Textures/Qantas/A332-tex.png"
+   ],
+   "files": {
+    "liveries/a332-qfa-gx-2.256.ktx2": "951329afc4b02fd0248b347c1416276248423cae75c0732aa73e284974c2dcb1",
+    "liveries/a332-qfa-gx-2.512.ktx2": "f95d4fe04d7d78c8027152a8989bbd64e0e8c44fe9c3fab2c39b7125af3ddd6f",
+    "liveries/a332-qfa-gx.1024.ktx2": "8cd6e2f18431dbda1403a8f1184149fb8fc4b21e797297d4407156393387873b",
+    "liveries/a332-qfa-gx.512.ktx2": "7c6f563052ab0821a526f0fa36c023cdeb317e5936ac6b1b802a19efdcceb1c3"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/FGDATA/IDG-A33X",
+     "rev": "1956d9b49272e510295949c8bf63b3f4bcd1c572",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a333-qfa-gx": {
+   "label": "Airbus A330-300 · Rolls-Royce",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "3D Model Innis Cunningham, UV map liveries Brett Harrison",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A333/A333-Qantas.xml",
+    "AI/Aircraft/A333/A333-main.xml",
+    "AI/Aircraft/A333/Models/A333.ac",
+    "AI/Aircraft/A333/Textures/Qantas/A333-tex.png"
+   ],
+   "files": {
+    "liveries/a333-qfa-gx-2.256.ktx2": "021fa195ff968e17178c896279048f4dcd4a2d0405595101b92b2b84832ccf73",
+    "liveries/a333-qfa-gx-2.512.ktx2": "ce76346cbc5c657a3feac1c9b12579da6765aa55cf9c19b5a02b841ad3269cfc",
+    "liveries/a333-qfa-gx.1024.ktx2": "32dc11d62d4e783ed48e5fa0c8edd6c19e653d98215d78e19490fb00f1d9fbde",
+    "liveries/a333-qfa-gx.512.ktx2": "b07e9f7db34a51685dc9bff7cb1fbe47718bd4228acd676fb63aa72e46844e9e"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/FGDATA/IDG-A33X",
+     "rev": "1956d9b49272e510295949c8bf63b3f4bcd1c572",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a320-anz-gx": {
+   "label": "Airbus A320ceo",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Brett Harrison",
+    "Yves Tolosa-Joas",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A320/A320-AirNewZealand.xml",
+    "AI/Aircraft/A320/A320-main.xml",
+    "AI/Aircraft/A320/Models/A320.ac",
+    "AI/Aircraft/A320/Textures/AirNewZealand/A320-tex.png"
+   ],
+   "files": {
+    "liveries/a320-anz-gx-2.256.ktx2": "1c69aa70d6f90e9cc8a945bd643771177bd11030fe249483a939b7a1978f1c11",
+    "liveries/a320-anz-gx-2.512.ktx2": "c84332157a25e610e623e311fcedbc3481eb9c926c8ec279929e1eddc0311a59",
+    "liveries/a320-anz-gx.1024.ktx2": "b5b3a0660ad0572008da20a766c7994a0eaa13977da5c4fd0862c6f11fe61e29",
+    "liveries/a320-anz-gx.512.ktx2": "c7b159b6759659bbd4eef0b348d808043694338aae97066a09a5a65d0c325eca"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/Bombbird2001/A320Family",
+     "rev": "f30d0f9c5d35072f1ffa0a45cd0dadcc3fe4a9e3",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "b744-dlh-gx": {
+   "label": "Boeing 747-400F",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Ian(Yves) Tolosa. Apr 2016",
+    "Yves Tolosa-Joas",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/747/744-Lufthansa.xml",
+    "AI/Aircraft/747/744-main.xml",
+    "AI/Aircraft/747/Models/744.ac",
+    "AI/Aircraft/747/Textures/Lufthansa/744-tex.png"
+   ],
+   "files": {
+    "liveries/b744-dlh-gx-2.256.ktx2": "02b4c9406a4500cfb1f8a71430c28b06fa3d3f50a4f0d4e67f6def9801def6ef",
+    "liveries/b744-dlh-gx-2.512.ktx2": "79980b76508ed27ff177b3cf817e75204685baeadb2f3f37f9b192f84809977b",
+    "liveries/b744-dlh-gx.1024.ktx2": "f6cfee018e4229aa6f5340e8ad6a5ec0f1475ba3a518a10f4d7bab760b702419",
+    "liveries/b744-dlh-gx.512.ktx2": "9aeb002398686054a05143bf5db9e12060caf6ef0ae3bb2f86ab32b5ac764b3e"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/FGMEMBERS/747-400",
+     "rev": "887ff4746c373e7167e664457200165fb6dfaa22",
+     "licence": "gpl-2.0-or-later"
+    },
+    {
+     "url": "https://github.com/LincolnWorks-FlightGear/747-8i",
+     "rev": "322e77bb5a454e04faea5cae6df2dd1daa9187f5",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "b77l-ely-gx": {
+   "label": "Boeing 777F",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Ian(Yves) Tolosa. September 2016",
+    "Yves Tolosa-Joas",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/777/77L-ELAL.xml",
+    "AI/Aircraft/777/77L-main.xml",
+    "AI/Aircraft/777/Models/77L.ac",
+    "AI/Aircraft/777/Textures/ELAL/77L-tex.png"
+   ],
+   "files": {
+    "liveries/b77l-ely-gx-2.1024.ktx2": "6d65804e08aca0e658e603ef30fc77fc45ff3054d97f84aa0fc70727eab563a7",
+    "liveries/b77l-ely-gx-2.512.ktx2": "dae9a2ec2693f34e32f9bf69ce1b7cb8fb9f94e0dd855504e68d607c4a7c4ecc",
+    "liveries/b77l-ely-gx-3.256.ktx2": "d6f5612360c030d20c55c943c665ec23a9b046edd74b5f5d8c6a6c30f6ec4053",
+    "liveries/b77l-ely-gx-3.512.ktx2": "291ca985b966256ba313b451f6da031ac9323cd5baf69ae469e7125f4006a3d4",
+    "liveries/b77l-ely-gx-4.256.ktx2": "47401ccb6b3cb1d4ce417aac0a9ddb1721fc357031e2ad863356d8c5f9b3d309",
+    "liveries/b77l-ely-gx-4.512.ktx2": "6633598c2e3f47facf4efe79d9a6d12d0433b31cc4c0c7715086b79cd83b8e6e",
+    "liveries/b77l-ely-gx-5.256.ktx2": "e16e30d1e9de0495d79ec0e15d8cc04ebbeed94471f5b0ded240474dbf88bf6a",
+    "liveries/b77l-ely-gx-5.512.ktx2": "f7ad4d7de33cd2136b7c748df1ef1dce33ff3156b669a186e23ac0bd6fc76652",
+    "liveries/b77l-ely-gx-6.256.ktx2": "2f61f66005b3cb7f6d6394323e96178e55444c0e7071203db0bc035083b165a3",
+    "liveries/b77l-ely-gx-6.512.ktx2": "b2b29bf36bd33c9610c9d7118fc2eb269e66c3f15131fa08b55937857047f668",
+    "liveries/b77l-ely-gx.1024.ktx2": "455f43a285790e8988a920ca6aa5a90a6333e7ef091f737418c9fe778a7f764d",
+    "liveries/b77l-ely-gx.512.ktx2": "c0b3355b17bde89f8aa24be8637796663137f1b7281794deda010472083b8f5b"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/franck-vmd/Boeing-777-Flightgear",
+     "rev": "cfa61378d1210a33e0520d4459d0baf1cf1511f5",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a333-pal-gx": {
+   "label": "Airbus A330-300 · Rolls-Royce",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "3D Model Innis Cunningham, UV map liveries Brett Harrison",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A333/A333-Philippines.xml",
+    "AI/Aircraft/A333/A333-main.xml",
+    "AI/Aircraft/A333/Models/A333.ac",
+    "AI/Aircraft/A333/Textures/Philippines/A333-tex.png"
+   ],
+   "files": {
+    "liveries/a333-pal-gx-2.256.ktx2": "5edecd8130c0830cd55b4d452e78dc79ea6ad39443471458e1f453775bea6688",
+    "liveries/a333-pal-gx-2.512.ktx2": "af6cdeed1c5245a25e4831a2f9e178dc8d5c8f3afab63db306b7fca0dd4ae0e0",
+    "liveries/a333-pal-gx.1024.ktx2": "e3c59be447a8178da7b5fe4c9adf5a1f76ecb402f9d635a4e263bfce9a0751af",
+    "liveries/a333-pal-gx.512.ktx2": "dc24ff961ae764f91872c20e84e93595a562046a392be4ce890770bfa535c211"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/FGDATA/IDG-A33X",
+     "rev": "1956d9b49272e510295949c8bf63b3f4bcd1c572",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a333-klm-gx": {
+   "label": "Airbus A330-300 · Rolls-Royce",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "3D Model Innis Cunningham, UV map liveries Brett Harrison",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A333/A333-KLM.xml",
+    "AI/Aircraft/A333/A333-main.xml",
+    "AI/Aircraft/A333/Models/A333.ac",
+    "AI/Aircraft/A333/Textures/KLM/A333-tex.png"
+   ],
+   "files": {
+    "liveries/a333-klm-gx-2.256.ktx2": "299244e8a64eb2edc2bf584f9b4bc1261e51d8fc0dd7b83e3cf839cc3f62cb34",
+    "liveries/a333-klm-gx-2.512.ktx2": "11d59333481d0e604cef3a01cf341ab7a4f243bc372116926b25b867e066a93e",
+    "liveries/a333-klm-gx.1024.ktx2": "f80ddd673af5501e07be1b3ca2eaa1df27fb7f213642bbbb1cbf2becec6aed75",
+    "liveries/a333-klm-gx.512.ktx2": "cec86c18502d4fde0c93032dee693f402d40b27f96766e7fc6fe5e1d0540f02a"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/FGDATA/IDG-A33X",
+     "rev": "1956d9b49272e510295949c8bf63b3f4bcd1c572",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "b789-sva-gx": {
+   "label": "Boeing 787-9 · current source",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Ian(Yves) Tolosa. August 2016",
+    "Yves Tolosa-Joas",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/787/789-Saudia.xml",
+    "AI/Aircraft/787/789-main.xml",
+    "AI/Aircraft/787/Models/789.ac",
+    "AI/Aircraft/787/Textures/Saudia/789-tex.png"
+   ],
+   "files": {
+    "liveries/b789-sva-gx-2.256.ktx2": "88183128ab787788f0f47ac1cf613437f76ed4a8fc39dc08872eca4f5ff4e667",
+    "liveries/b789-sva-gx-2.512.ktx2": "4acf17449431526e4c2411091132f4f0f9e0f9e837720f35aaab4e575aa23c7f",
+    "liveries/b789-sva-gx.1024.ktx2": "4500801e3551a9815d00cf0e17a33b0574f46d9e99bc55c3c997e2e4add7dda3",
+    "liveries/b789-sva-gx.512.ktx2": "eceb8dadcbf4c666e0ed94ccae3466b539067cc45fc424e70fcf5aab5ae7b931"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/IskenderWang/787-family",
+     "rev": "02626b5b659d89b9399943ee167bbb0b46f0c871",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "a319-afr-gx": {
+   "label": "Airbus A319ceo",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Brett Harrison",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/A319/A319-AirFrance.xml",
+    "AI/Aircraft/A319/A319-main.xml",
+    "AI/Aircraft/A319/Models/A319.ac",
+    "AI/Aircraft/A319/Textures/AirFrance/A319-tex.png"
+   ],
+   "files": {
+    "liveries/a319-afr-gx-2.256.ktx2": "b3228f424a222cc9b510d6273cdd0112cf74f48db8d7f1e82056e2d5d7550524",
+    "liveries/a319-afr-gx-2.512.ktx2": "5c58ecde94c1bc2b1a3a291b4637e2331362dba86481b10d4871e48dfc15b77e",
+    "liveries/a319-afr-gx.1024.ktx2": "d2964bab9a450fc6746a8ca1bd144423327fdab864b1ce370292cd03fea6660a",
+    "liveries/a319-afr-gx.512.ktx2": "4218b8d2cb219d1b9d6fe53957fcc5137e37ee70aaeeda85705c57450c291573"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/Bombbird2001/A320Family",
+     "rev": "f30d0f9c5d35072f1ffa0a45cd0dadcc3fe4a9e3",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  },
+  "b738-mas-gx": {
+   "label": "Boeing 737-800",
+   "licence": "GPL-2.0-only",
+   "repo": "https://gitlab.com/flightgear/fgdata",
+   "rev": "6da063069809cb53f2674fa309fbf38e8aeeea54",
+   "authors": [
+    "Brett Harrison",
+    "James Turner",
+    "FlightGear contributors"
+   ],
+   "sources": [
+    "README.md",
+    "LICENSE.md",
+    "AI/Aircraft/738/738-MalaysiaAirlines.xml",
+    "AI/Aircraft/738/738-main.xml",
+    "AI/Aircraft/738/Models/737-800.ac",
+    "AI/Aircraft/738/Textures/MalaysiaAirlines/738-tex.png"
+   ],
+   "files": {
+    "liveries/b738-mas-gx.1024.ktx2": "e08a63d4326d0c010cd735e2eba01eea2d10de71f94b4d32f0688bddc60d36cf",
+    "liveries/b738-mas-gx.512.ktx2": "48d74cc0a1c640316c447ecb8fce4c11f821a24136d210e64e487cb6c1c38331"
+   },
+   "airframe": [
+    {
+     "url": "https://github.com/YV3399/737-800YV",
+     "rev": "9d967d89dd2ee0ae1bf01d00c49839a574aa9da5",
+     "licence": "gpl-2.0-or-later"
+    }
+   ]
+  }
+ }
+}

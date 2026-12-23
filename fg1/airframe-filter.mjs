@@ -1,0 +1,1 @@
+export const airframeExcluded = name => /cockpit|interior|instruments?|panel|cabin|seat|pilot|passenger|avionics|ground|equipment|pushback|tug|stairs|human|flightdeck|(?:^|[-_/])gpu(?:$|[-_.])/i.test(name);

@@ -1,0 +1,13 @@
+[
+  {"donor": "a321-american", "materials": ["AAL_surface"], "id": "a321-ibe-gx", "key": "fg-970e93e6419e06e09e0fe900", "label": "A321 Iberia", "tips": ["tex_surface"], "small": ["tex_surface"]},
+  {"donor": "a332-hawaiian", "materials": ["HAL_surface"], "cowls": ["343_blank_surface"], "small": ["343_blank_surface"], "id": "a332-qfa-gx", "key": "fg-7e97aad86cad8b3c1b468f6b", "label": "A332 Qantas", "plainCowl": true},
+  {"donor": "a333-aca-lv", "materials": ["323_blank_surface"], "cowls": ["343_blank_surface"], "small": ["343_blank_surface"], "id": "a333-qfa-gx", "key": "fg-5d86670a315c206e29790253", "label": "A333 Qantas"},
+  {"donor": "a320-american", "materials": ["AAL_surface"], "id": "a320-anz-gx", "key": "fg-4af2d368faff8917eabee152", "label": "A320 AirNewZealand", "tips": ["tex_surface"], "small": ["tex_surface"]},
+  {"donor": "b744-cpa-lv", "materials": ["freighter_surface", "freighter_surface.001"], "quad": true, "small": ["freighter_surface.001"], "id": "b744-dlh-gx", "key": "fg-e32eeb9efadfae586e48bfe9", "label": "B744 Lufthansa"},
+  {"donor": "b77l-cks-lv", "materials": ["AFR1blanc_surface", "AFR5blanc_surface", "AFR4blanc_surface", "AFR3_surface", "AFR5blanc_surface.001"], "cowls": ["AFR8LAT_surface"], "small": ["AFR4blanc_surface", "AFR3_surface", "AFR5blanc_surface.001", "AFR8LAT_surface"], "id": "b77l-ely-gx", "key": "fg-7475b5aef88c8abb3babf18d", "label": "B77L ELAL", "glass": true},
+  {"donor": "a333-aca-lv", "materials": ["323_blank_surface"], "cowls": ["343_blank_surface"], "small": ["343_blank_surface"], "id": "a333-pal-gx", "key": "fg-d7bcb4368f0f73be6ed262c9", "label": "A333 Philippines"},
+  {"donor": "a333-aca-lv", "materials": ["323_blank_surface"], "cowls": ["343_blank_surface"], "small": ["343_blank_surface"], "id": "a333-klm-gx", "key": "fg-8b922211fb7dcf290624e0dd", "label": "A333 KLM"},
+  {"donor": "b789-current-aal-rb", "materials": ["787-9_surface.001"], "cowls": ["GEnx_surface air-premia-engines"], "small": ["GEnx_surface air-premia-engines"], "id": "b789-sva-gx", "key": "fg-98e99c6c0cfef3e4b0a37acd", "label": "B789 Saudia"},
+  {"donor": "a319-delta", "materials": ["DAL_surface"], "id": "a319-afr-gx", "key": "fg-037719dac4861bebdccef605", "label": "A319 AirFrance", "tips": ["tex_surface"], "small": ["tex_surface"]},
+  {"donor": "b738-american", "materials": ["AAL_"], "id": "b738-mas-gx", "key": "fg-1bc0ed0de0e0008226210c4d", "label": "B738 MalaysiaAirlines", "small": [], "glass": true}
+]
